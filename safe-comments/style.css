@@ -1,0 +1,167 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #242136;
+  background: #f5f4fa;
+  line-height: 1.5;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.board {
+  width: min(100% - 2rem, 42rem);
+  margin: clamp(1.5rem, 6vw, 4rem) auto;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 1.2rem;
+}
+
+.panel {
+  margin-bottom: 1rem;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid #dedbe9;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+form, .field {
+  display: grid;
+}
+
+form {
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.field {
+  gap: 0.25rem;
+}
+
+label {
+  font-weight: 650;
+}
+
+.hint, .empty-state, .comment-count, .comment-number {
+  color: #635d74;
+  font-size: 0.875rem;
+}
+
+input, textarea, button {
+  font: inherit;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #8a839b;
+  border-radius: 0.5rem;
+  color: inherit;
+  background: #fff;
+}
+
+textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+:focus-visible {
+  outline: 2px solid #5841b1;
+  outline-offset: 3px;
+}
+
+[aria-invalid="true"] {
+  border-color: #b51e3d;
+}
+
+.field-error {
+  color: #a31935;
+  font-size: 0.875rem;
+}
+
+.field-error:empty {
+  margin-top: -0.25rem;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.add-button {
+  justify-self: start;
+  color: #fff;
+  background: #5841b1;
+}
+
+.add-button:hover {
+  background: #443088;
+}
+
+.comments-header, .comment-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.comments-header {
+  justify-content: space-between;
+}
+
+.empty-state {
+  margin-top: 0.75rem;
+}
+
+.comment-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.comment {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #dedbe9;
+}
+
+.comment-author, .comment-body {
+  overflow-wrap: anywhere;
+}
+
+.comment-body {
+  margin-top: 0.5rem;
+  white-space: pre-wrap;
+}
+
+.remove-button {
+  margin-left: auto;
+  border-color: #dedbe9;
+  color: #5841a3;
+  background: #fff;
+  font-size: 0.875rem;
+}
+
+.remove-button:hover {
+  background: #f3efff;
+}
